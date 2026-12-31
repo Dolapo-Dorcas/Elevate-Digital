@@ -1,0 +1,2385 @@
+{
+  "name": "Elevate Digital Lead Management",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_DOCUMENT_ID",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital Marketing Lead"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "REPLACE_WITH_SHEET_NAME",
+          "mode": "id",
+          "cachedResultName": "Hot Lead"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Submission Date": "={{ $json['Submission Date'] }}",
+            "FullName": "={{ $json.FullName }}",
+            "Phone Number": "={{ $json['Phone Number'] }}",
+            "Email": "={{ $json.Email }}",
+            "Company Name": "={{ $json['Company Name'] }}",
+            "Company Website": "={{ $json['Company Website'] }}",
+            "Industry": "={{ $json.Industry }}",
+            "Company Size": "={{ $json['Company Size'] }}",
+            "Estimated Monthly Marketing Budget (£)": "={{ $json['Estimated Monthly Marketing Budget (£)'] }}",
+            "Marketing Service Required": "={{ $json['Marketing Service Required '] }}",
+            "Project Timeline": "={{ $json['Project Timeline'] }}",
+            "Lead Source": "={{ $json['Lead Source'] }}",
+            "Lead Status": "={{ $json['Lead Status'] }}",
+            "Assigned to": "={{ $json['Assigned to'] }}",
+            "LeadScore": "={{ $json.LeadScore }}",
+            "LeadCategory": "={{ $json.LeadCategory }}",
+            "Priority": "={{ $json.Priority }}",
+            "QualificationReason": "={{ $json.QualificationReason }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Submission Date",
+              "displayName": "Submission Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "FullName",
+              "displayName": "FullName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Name",
+              "displayName": "Company Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Website",
+              "displayName": "Company Website",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Size",
+              "displayName": "Company Size",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Marketing Service Required",
+              "displayName": "Marketing Service Required",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Estimated Monthly Marketing Budget (£)",
+              "displayName": "Estimated Monthly Marketing Budget (£)",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Project Timeline",
+              "displayName": "Project Timeline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lead Source",
+              "displayName": "Lead Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lead Status",
+              "displayName": "Lead Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Assigned to",
+              "displayName": "Assigned to",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "LeadScore",
+              "displayName": "LeadScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "LeadCategory",
+              "displayName": "LeadCategory",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Priority",
+              "displayName": "Priority",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "QualificationReason",
+              "displayName": "QualificationReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        832,
+        -272
+      ],
+      "id": "4d765cc7-718e-4deb-b097-e6572654106e",
+      "name": "Hot Lead Database"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_DOCUMENT_ID",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital Marketing Lead"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "REPLACE_WITH_SHEET_NAME",
+          "mode": "id",
+          "cachedResultName": "Warm Lead"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "FullName": "={{ $json.FullName }}",
+            "Submission Date": "={{ $json['Submission Date'] }}",
+            "Phone Number": "={{ $json['Phone Number'] }}",
+            "Email": "={{ $json.Email }}",
+            "Company Name": "={{ $json['Company Name'] }}",
+            "Company Website": "={{ $json['Company Website'] }}",
+            "Industry": "={{ $json.Industry }}",
+            "Company Size": "={{ $json['Company Size'] }}",
+            "Marketing Service Required": "={{ $json['Marketing Service Required '] }}",
+            "Estimated Monthly Marketing Budget (£)": "={{ $json['Estimated Monthly Marketing Budget (£)'] }}",
+            "Project Timeline": "={{ $json['Project Timeline'] }}",
+            "Lead Source": "={{ $json['Lead Source'] }}",
+            "Lead Status": "={{ $json['Lead Status'] }}",
+            "Assigned to": "={{ $json['Assigned to'] }}",
+            "LeadScore": "={{ $json.LeadScore }}",
+            "LeadCategory": "={{ $json.LeadCategory }}",
+            "Priority": "={{ $json.Priority }}",
+            "QualificationReason": "={{ $json.QualificationReason }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Submission Date",
+              "displayName": "Submission Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "FullName",
+              "displayName": "FullName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Name",
+              "displayName": "Company Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Website",
+              "displayName": "Company Website",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Size",
+              "displayName": "Company Size",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Marketing Service Required",
+              "displayName": "Marketing Service Required",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Estimated Monthly Marketing Budget (£)",
+              "displayName": "Estimated Monthly Marketing Budget (£)",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Project Timeline",
+              "displayName": "Project Timeline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lead Source",
+              "displayName": "Lead Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lead Status",
+              "displayName": "Lead Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Assigned to",
+              "displayName": "Assigned to",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "LeadScore",
+              "displayName": "LeadScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "LeadCategory",
+              "displayName": "LeadCategory",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Priority",
+              "displayName": "Priority",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "QualificationReason",
+              "displayName": "QualificationReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        832,
+        0
+      ],
+      "id": "f080f90a-84c3-4db9-b4df-6e103a1ab704",
+      "name": "Warm Lead Database"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_DOCUMENT_ID",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital Marketing Lead"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "REPLACE_WITH_SHEET_NAME",
+          "mode": "id",
+          "cachedResultName": "Cold Lead"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Submission Date": "={{ $json['Submission Date'] }}",
+            "FullName": "={{ $json.FullName }}",
+            "Phone Number": "={{ $json['Phone Number'] }}",
+            "Email": "={{ $json.Email }}",
+            "Company Name": "={{ $json['Company Name'] }}",
+            "Company Size": "={{ $json['Company Size'] }}",
+            "Marketing Service Required": "={{ $json['Marketing Service Required '] }}",
+            "Estimated Monthly Marketing Budget (£)": "={{ $json['Estimated Monthly Marketing Budget (£)'] }}",
+            "Project Timeline": "={{ $json['Project Timeline'] }}",
+            "Lead Source": "={{ $json['Lead Source'] }}",
+            "Lead Status": "={{ $json['Lead Status'] }}",
+            "Assigned to": "={{ $json['Assigned to'] }}",
+            "LeadScore": "={{ $json.LeadScore }}",
+            "LeadCategory": "={{ $json.LeadCategory }}",
+            "Priority": "={{ $json.Priority }}",
+            "QualificationReason": "={{ $json.QualificationReason }}",
+            "Company Website": "={{ $json['Company Website'] }}",
+            "Industry": "={{ $json.Industry }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Submission Date",
+              "displayName": "Submission Date",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "FullName",
+              "displayName": "FullName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Name",
+              "displayName": "Company Name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Website",
+              "displayName": "Company Website",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Company Size",
+              "displayName": "Company Size",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Marketing Service Required",
+              "displayName": "Marketing Service Required",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Estimated Monthly Marketing Budget (£)",
+              "displayName": "Estimated Monthly Marketing Budget (£)",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Project Timeline",
+              "displayName": "Project Timeline",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lead Source",
+              "displayName": "Lead Source",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lead Status",
+              "displayName": "Lead Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Assigned to",
+              "displayName": "Assigned to",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "LeadScore",
+              "displayName": "LeadScore",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "LeadCategory",
+              "displayName": "LeadCategory",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Priority",
+              "displayName": "Priority",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "QualificationReason",
+              "displayName": "QualificationReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        832,
+        272
+      ],
+      "id": "ccc452b5-2db7-4804-b124-6547b71393b7",
+      "name": "Cold Lead Database"
+    },
+    {
+      "parameters": {
+        "formId": "REPLACE_WITH_FORM_ID",
+        "onlyAnswers": false
+      },
+      "type": "n8n-nodes-base.typeformTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        80,
+        0
+      ],
+      "id": "8394bddc-bb64-4f65-9eef-68c18d9cf08b",
+      "name": "New Marketing Enquiry"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "08b52d86-fb1e-491e-8122-7e6557572d62",
+              "name": "FullName",
+              "value": "={{\n  (\n    ($json.form_response.answers['First name'] || '') +\n    ' ' +\n    ($json.form_response.answers['Last name'] || '')\n  )\n  .trim()\n  .toLowerCase()\n  .replace(/\\b\\w/g, letter => letter.toUpperCase())\n}}",
+              "type": "string"
+            },
+            {
+              "id": "a007db9f-a811-44df-a8bd-4223766b103b",
+              "name": "Phone Number",
+              "value": "={{\n  String($json.form_response.answers['Phone number'] || '')\n    .trim()\n    .replace(/\\s+/g, '')\n}}",
+              "type": "string"
+            },
+            {
+              "id": "d2deaec0-40a2-4e74-bce3-9c1433ff886b",
+              "name": "Email",
+              "value": "={{\n  ($json.form_response.answers['Email'] || '')\n    .trim()\n    .toLowerCase()\n}}",
+              "type": "string"
+            },
+            {
+              "id": "fb2eae33-d353-45c2-a05c-9651f9e7a401",
+              "name": "Company Name",
+              "value": "={{\n  ($json.form_response.answers['Company Name'] || '')\n    .trim()\n    .toLowerCase()\n    .replace(/\\b\\w/g, letter => letter.toUpperCase())\n}}",
+              "type": "string"
+            },
+            {
+              "id": "ecaf22e4-a500-4bfa-b3d2-2ae949a42d1a",
+              "name": "Company Website",
+              "value": "={{\n  ($json.form_response.answers['Company Website'] || '').trim()\n}}",
+              "type": "string"
+            },
+            {
+              "id": "4fdd9862-4613-4477-a3b8-7ed689bfde06",
+              "name": "Industry",
+              "value": "={{\n  (\n    $json.form_response.answers['Industry'] === 'Other'\n      ? $json.form_response.answers['Please specify your industry']\n      : $json.form_response.answers['Industry']\n  || '')\n  .trim()\n  .toLowerCase()\n  .replace(/\\b\\w/g, letter => letter.toUpperCase())\n}}",
+              "type": "string"
+            },
+            {
+              "id": "e09db693-5b08-4ad2-aafb-8e4bd063b8fb",
+              "name": "Company Size",
+              "value": "={{\n  ($json.form_response.answers['Company Size'] || '').trim()\n}}",
+              "type": "string"
+            },
+            {
+              "id": "f3417207-02aa-4530-9fe9-b1082eacdb5c",
+              "name": "Marketing Service Required ",
+              "value": "={{\n  (() => {\n    const value =\n      $json.form_response.answers['Marketing Service Required '] ??\n      $json.form_response.answers['Marketing Service Required'];\n\n    const services = Array.isArray(value)\n      ? [...new Set(value.filter(Boolean))]\n      : value\n        ? [value]\n        : [];\n\n    if (services.length === 0) return '';\n    if (services.length === 1) return services[0];\n    if (services.length === 2) return services.join(' and ');\n\n    return `${services.slice(0, -1).join(', ')} and ${services[services.length - 1]}`;\n  })()\n}}",
+              "type": "string"
+            },
+            {
+              "id": "06c525a2-e54f-43ef-925f-1c0b095b5322",
+              "name": "Estimated Monthly Marketing Budget (£)",
+              "value": "={{\n  Number(\n    $json.form_response.answers['Estimated Monthly Marketing Budget (£)'] || 0\n  )\n}}",
+              "type": "number"
+            },
+            {
+              "id": "93138a72-1ea6-4b20-bafb-4b40aea0f8ce",
+              "name": "Project Timeline",
+              "value": "={{\n  ($json.form_response.answers['Project Timeline'] || '')\n    .trim()\n}}",
+              "type": "string"
+            },
+            {
+              "id": "715ea43c-6575-42cb-843f-8661e91d6c0c",
+              "name": "Submission Date",
+              "value": "={{\n  DateTime\n    .fromISO($json.form_response.submitted_at)\n    .setZone('Europe/London')\n    .toFormat('dd/LL/yyyy HH:mm:ss')\n}}",
+              "type": "string"
+            },
+            {
+              "id": "5f4a3eef-2ced-43f2-9d1c-9712463b1d43",
+              "name": "Lead Source",
+              "value": "Typeform",
+              "type": "string"
+            },
+            {
+              "id": "9e891117-2678-432a-9d77-c9c7f6488ed9",
+              "name": "Lead Status",
+              "value": "New Lead",
+              "type": "string"
+            },
+            {
+              "id": "787fedef-7b61-4c8c-88cb-bd754fda9f6f",
+              "name": "Assigned to",
+              "value": "Marketing Team",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        272,
+        0
+      ],
+      "id": "5c98562d-5650-4d60-aabc-668cfdb549fa",
+      "name": "Clean and Format Lead Data"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const budget = Number(\n  $json['Estimated Monthly Marketing Budget (£)'] || 0\n);\n\nconst timeline = String(\n  $json['Project Timeline'] || ''\n)\n  .trim()\n  .toLowerCase();\n\nconst companySize = String(\n  $json['Company Size'] || ''\n)\n  .trim()\n  .toLowerCase();\n\n// Find the marketing service field even if there is hidden spacing\nconst serviceKey = Object.keys($json).find(\n  key => key.trim().toLowerCase() === 'marketing service required'\n);\n\nconst rawServices = serviceKey ? $json[serviceKey] : '';\n\n// Convert the service answer into one clean string\nconst servicesText = Array.isArray(rawServices)\n  ? rawServices.join(' ')\n  : String(rawServices || '');\n\nconst serviceCheck = servicesText\n  .toLowerCase()\n  .normalize('NFKD')\n  .replace(/[^a-z0-9]/g, '');\n\nlet leadScore = 0;\nconst reasons = [];\n\n// Budget scoring\nif (budget >= 10000) {\n  leadScore += 40;\n  reasons.push('High monthly marketing budget');\n} else if (budget >= 5000) {\n  leadScore += 30;\n  reasons.push('Strong monthly marketing budget');\n} else if (budget >= 2500) {\n  leadScore += 20;\n  reasons.push('Moderate monthly marketing budget');\n} else if (budget >= 1000) {\n  leadScore += 10;\n  reasons.push('Entry-level monthly marketing budget');\n} else {\n  reasons.push('Limited monthly marketing budget');\n}\n\n// Timeline scoring\nif (timeline === 'immediately') {\n  leadScore += 30;\n  reasons.push('Ready to start immediately');\n} else if (timeline === 'within 30 days') {\n  leadScore += 20;\n  reasons.push('Planning to start within 30 days');\n} else if (timeline === 'within 3 months') {\n  leadScore += 10;\n  reasons.push('Planning to start within three months');\n} else {\n  reasons.push('Currently exploring options');\n}\n\n// Marketing service scoring\nif (serviceCheck.includes('fullservicemarketingsupport')) {\n  leadScore += 20;\n  reasons.push('Interested in full-service marketing support');\n} else if (serviceCheck.includes('marketingautomation')) {\n  leadScore += 10;\n  reasons.push('Interested in marketing automation');\n}\n\n// Company size scoring\nconst companySizeCheck = companySize.replace(/[^a-z0-9+]/g, '');\n\nif (\n  companySizeCheck.includes('51200') ||\n  companySizeCheck.includes('200+')\n) {\n  leadScore += 10;\n  reasons.push('Established company size');\n} else if (companySizeCheck.includes('1150')) {\n  leadScore += 5;\n  reasons.push('Growing company size');\n}\n\n// Final classification\nlet leadCategory;\nlet priority;\n\nif (leadScore >= 70) {\n  leadCategory = 'Hot Lead';\n  priority = 'High';\n} else if (leadScore >= 40) {\n  leadCategory = 'Warm Lead';\n  priority = 'Medium';\n} else {\n  leadCategory = 'Cold Lead';\n  priority = 'Low';\n}\n\n// Final output\nreturn {\n  json: {\n    ...$json,\n    LeadScore: leadScore,\n    LeadCategory: leadCategory,\n    Priority: priority,\n    QualificationReason: reasons.join('; ')\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        0
+      ],
+      "id": "f2889a0d-817e-48af-9003-1a8f521e6fc3",
+      "name": "Calculate Lead Score"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.LeadCategory }}",
+                    "rightValue": "Hot Lead",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "257967f4-afbf-460f-8474-fcf3d70fb46d"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Hot Lead"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "22980aa9-4aa7-4acc-ae76-53b4278745e9",
+                    "leftValue": "={{ $json.LeadCategory }}",
+                    "rightValue": "Warm Lead",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Warm Lead"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "ca7d163f-df4b-4675-80d3-0767bdeb2a07",
+                    "leftValue": "={{ $json.LeadCategory }}",
+                    "rightValue": "Cold Lead",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Cold Lead"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        624,
+        -16
+      ],
+      "id": "2a422ea2-458b-4601-8486-fccd570986b5",
+      "name": "Route by Lead Category"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.Email }}",
+        "subject": "We’ve Received Your Enquiry \n Elevate Digital",
+        "message": "=<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Elevate Digital Enquiry Confirmation</title>\n\n  <style>\n    body,\n    table,\n    td,\n    p,\n    h1,\n    h2 {\n      margin: 0;\n      padding: 0;\n    }\n\n    @media only screen and (max-width: 600px) {\n      .email-container {\n        width: 100% !important;\n      }\n\n      .content-section {\n        padding: 34px 28px !important;\n      }\n\n      .main-heading {\n        font-size: 35px !important;\n        line-height: 1.25 !important;\n      }\n\n      .body-text {\n        font-size: 18px !important;\n        line-height: 1.7 !important;\n      }\n\n      .logo-image {\n        max-width: 300px !important;\n      }\n    }\n\n    @media (prefers-color-scheme: dark) {\n      .main-heading,\n      .section-heading,\n      .strong-text {\n        color: #ffffff !important;\n      }\n\n      .body-text,\n      .detail-text,\n      .footer-text {\n        color: #dce7f0 !important;\n      }\n\n      .summary-card,\n      .next-card {\n        border-color: #3b4f5d !important;\n      }\n    }\n\n    @media (prefers-color-scheme: light) {\n      .main-heading,\n      .section-heading,\n      .strong-text {\n        color: #18202a !important;\n      }\n\n      .body-text,\n      .detail-text,\n      .footer-text {\n        color: #3d4854 !important;\n      }\n\n      .summary-card,\n      .next-card {\n        border-color: #9ab8ca !important;\n      }\n    }\n  </style>\n</head>\n\n<body style=\"margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;\">\n\n  <table\n    role=\"presentation\"\n    width=\"100%\"\n    cellspacing=\"0\"\n    cellpadding=\"0\"\n    border=\"0\"\n    style=\"width:100%;\"\n  >\n    <tr>\n      <td align=\"center\" style=\"padding:20px 10px;\">\n\n        <table\n          class=\"email-container\"\n          role=\"presentation\"\n          width=\"680\"\n          cellspacing=\"0\"\n          cellpadding=\"0\"\n          border=\"0\"\n          style=\"\n            width:100%;\n            max-width:680px;\n            border-radius:16px;\n            overflow:hidden;\n          \"\n        >\n\n          <!-- Accent line -->\n          <tr>\n            <td\n              height=\"6\"\n              style=\"\n                height:6px;\n                background-color:#18a8c5;\n                font-size:0;\n                line-height:0;\n              \"\n            >\n              &nbsp;\n            </td>\n          </tr>\n\n          <!-- Logo section -->\n          <tr>\n            <td\n              align=\"center\"\n              style=\"\n                padding:34px 24px 28px;\n                text-align:center;\n              \"\n            >\n              <img\n                class=\"logo-image\"\n                src=\"https://example.com/logo.png\"\n                alt=\"Elevate Digital\"\n                width=\"310\"\n                style=\"\n                  display:block;\n                  width:100%;\n                  max-width:310px;\n                  height:auto;\n                  margin:0 auto;\n                  border:0;\n                \"\n              >\n            </td>\n          </tr>\n\n          <!-- Main content -->\n          <tr>\n            <td\n              class=\"content-section\"\n              style=\"\n                padding:38px 44px 42px;\n              \"\n            >\n\n              <h1\n                class=\"main-heading\"\n                style=\"\n                  margin:0 0 30px;\n                  font-size:42px;\n                  line-height:1.22;\n                  font-weight:700;\n                  text-align:left;\n                \"\n              >\n                Your marketing consultation request has been received\n              </h1>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 24px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                Dear <strong class=\"strong-text\">{{ $json.FullName }}</strong>,\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 24px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                Thank you for contacting\n                <strong class=\"strong-text\">Elevate Digital</strong>.\n                We have successfully received and recorded the information you provided about your business and marketing requirements.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 34px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                Based on the information you submitted, your enquiry has been accepted for consultation. One of our marketing specialists will carefully review your requirements and contact you shortly to discuss the most suitable strategy for your business.\n              </p>\n\n              <!-- Enquiry summary -->\n              <table\n                class=\"summary-card\"\n                role=\"presentation\"\n                width=\"100%\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  width:100%;\n                  border:1px solid;\n                  border-radius:14px;\n                \"\n              >\n                <tr>\n                  <td style=\"padding:28px;\">\n\n                    <h2\n                      class=\"section-heading\"\n                      style=\"\n                        margin:0 0 22px;\n                        font-size:27px;\n                        line-height:1.3;\n                        font-weight:700;\n                      \"\n                    >\n                      Your enquiry summary\n                    </h2>\n\n                    <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">\n                      <strong class=\"strong-text\">Company:</strong>\n                      {{ $json[\"Company Name\"] }}\n                    </p>\n\n                    <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">\n                      <strong class=\"strong-text\">Industry:</strong>\n                      {{ $json.Industry }}\n                    </p>\n\n                    <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">\n                      <strong class=\"strong-text\">Service required:</strong>\n                      {{ $json[\"Marketing Service Required\"] }}\n                    </p>\n\n                    <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">\n                      <strong class=\"strong-text\">Estimated monthly budget:</strong>\n                      £{{ Number($json[\"Estimated Monthly Marketing Budget (£)\"] || 0).toLocaleString(\"en-GB\") }}\n                    </p>\n\n                    <p class=\"detail-text\" style=\"margin:0; font-size:17px; line-height:1.65;\">\n                      <strong class=\"strong-text\">Project timeline:</strong>\n                      {{ $json[\"Project Timeline\"] }}\n                    </p>\n\n                  </td>\n                </tr>\n              </table>\n\n              <!-- What happens next -->\n              <table\n                class=\"next-card\"\n                role=\"presentation\"\n                width=\"100%\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  width:100%;\n                  margin-top:26px;\n                  border-left:5px solid #18a8c5;\n                  border-top:1px solid;\n                  border-right:1px solid;\n                  border-bottom:1px solid;\n                  border-radius:12px;\n                \"\n              >\n                <tr>\n                  <td style=\"padding:27px;\">\n\n                    <h2\n                      class=\"section-heading\"\n                      style=\"\n                        margin:0 0 18px;\n                        font-size:25px;\n                        line-height:1.3;\n                        font-weight:700;\n                      \"\n                    >\n                      What happens next?\n                    </h2>\n\n                    <p class=\"detail-text\" style=\"margin:0 0 13px; font-size:17px; line-height:1.65;\">\n                      • Our team will review your enquiry in detail.\n                    </p>\n\n                    <p class=\"detail-text\" style=\"margin:0 0 13px; font-size:17px; line-height:1.65;\">\n                      • We’ll assess your marketing goals, priorities and requirements.\n                    </p>\n\n                    <p class=\"detail-text\" style=\"margin:0; font-size:17px; line-height:1.65;\">\n                      • One of our specialists will contact you shortly to discuss the next steps.\n                    </p>\n\n                  </td>\n                </tr>\n              </table>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:32px 0 22px;\n                  font-size:18px;\n                  line-height:1.75;\n                \"\n              >\n                We appreciate your interest in working with Elevate Digital and look forward to learning more about your business.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0;\n                  font-size:18px;\n                  line-height:1.7;\n                \"\n              >\n                Kind regards,<br>\n                <strong class=\"strong-text\">The Elevate Digital Team</strong>\n              </p>\n\n            </td>\n          </tr>\n\n          <!-- Footer -->\n          <tr>\n            <td\n              align=\"center\"\n              style=\"\n                padding:25px 20px;\n                border-top:1px solid #18a8c5;\n              \"\n            >\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0 0 6px;\n                  font-size:16px;\n                  font-weight:700;\n                \"\n              >\n                Elevate Digital\n              </p>\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0 0 10px;\n                  font-size:14px;\n                  line-height:1.6;\n                \"\n              >\n                Elevating Brands. Driving Growth.\n              </p>\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0;\n                  font-size:12px;\n                  line-height:1.6;\n                \"\n              >\n                © 2026 Elevate Digital. All rights reserved.\n              </p>\n\n            </td>\n          </tr>\n\n        </table>\n\n      </td>\n    </tr>\n  </table>\n\n</body>\n</html>",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "Elevate Digital"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1008,
+        -272
+      ],
+      "id": "2c5ce0b3-e8a6-4cb0-81ff-d365990d4b0b",
+      "name": "Confirmation Email"
+    },
+    {
+      "parameters": {
+        "resource": "channelMessage",
+        "teamId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_TEAM_ID",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital"
+        },
+        "channelId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_CHANNEL_ID",
+          "mode": "id",
+          "cachedResultName": "Hot Leads"
+        },
+        "contentType": "html",
+        "message": "=<h2>🚨 New Hot Lead Received</h2>\n\n<p><strong>Name:</strong> {{ $('Hot Lead Database').item.json.FullName }}</p>\n\n<p><strong>Company:</strong> {{ $('Hot Lead Database').item.json['Company Name'] }}</p>\n\n<p><strong>Business Email:</strong> {{ $('Hot Lead Database').item.json.Email }}</p>\n\n<p><strong>Phone Number:</strong> {{ $('Hot Lead Database').item.json['Phone Number'] }}</p>\n\n<p><strong>Company Size:</strong> {{ $('Hot Lead Database').item.json['Company Size'] }}</p>\n\n<p><strong>Services Required:</strong> {{ $('Hot Lead Database').item.json['Marketing Service Required'] }}</p>\n\n<p><strong>Estimated Monthly Budget:</strong> £{{ $('Hot Lead Database').item.json['Estimated Monthly Marketing Budget (£)'] }}</p>\n\n<p><strong>Timeline:</strong> {{ $('Hot Lead Database').item.json['Project Timeline'] }}</p>\n\n<p><strong>Lead Score:</strong> {{ $('Hot Lead Database').item.json.LeadScore }}</p>\n\n<hr>\n\n<p>⚡ <strong>Action Required</strong></p>\n\n<p>Please review this lead and contact the prospect as soon as possible.</p>",
+        "options": {
+          "includeLinkToWorkflow": false
+        }
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        1184,
+        -272
+      ],
+      "id": "def52825-cc99-45b8-9269-9254cd118453",
+      "name": "Teams Alert"
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "workspace": "REPLACE_WITH_WORKSPACE",
+        "name": "={{ \"🔥 New Lead - \" + $('Hot Lead Database').item.json.FullName }}",
+        "otherProperties": {
+          "assignee": "REPLACE_WITH_ASANA_ASSIGNEE_ID",
+          "due_on": "={{ $now.toFormat('yyyy-MM-dd') }}",
+          "notes": "=={{ \n`LEAD DETAILS\n\nName: ${$('Hot Lead Database').item.json.FullName}\nCompany: ${$('Hot Lead Database').item.json['Company Name']}\nBusiness Email: ${$('Hot Lead Database').item.json.Email}\nPhone Number: ${$('Hot Lead Database').item.json['Phone Number']}\n\nCompany Size: ${$('Hot Lead Database').item.json['Company Size']}\nService Required: ${$('Hot Lead Database').item.json['Marketing Service Required']}\nEstimated Monthly Budget: £${$('Hot Lead Database').item.json['Estimated Monthly Marketing Budget (£)']}\nProject Timeline: ${$('Hot Lead Database').item.json['Project Timeline']}\nLead Score: ${$('Hot Lead Database').item.json.LeadScore}\n\nACTION REQUIRED\n\nReview this hot lead and contact the prospect as soon as possible.`\n}}",
+          "projects": [
+            "1216582709486109"
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.asana",
+      "typeVersion": 1,
+      "position": [
+        1376,
+        -272
+      ],
+      "id": "9fce30ec-096d-4f85-a915-c26d691f53a6",
+      "name": "Follow-up Task"
+    },
+    {
+      "parameters": {
+        "amount": 30,
+        "unit": "minutes"
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1552,
+        -272
+      ],
+      "id": "7d31d07a-ab1f-4295-9910-e0e53f251c0b",
+      "name": "Follow-up Delay"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Hot Lead Database').item.json.Email }}",
+        "subject": "Let's discuss your marketing goals",
+        "message": "=<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Elevate Digital Consultation – Next Steps</title>\n\n  <style>\n    body,\n    table,\n    td,\n    p,\n    h1,\n    h2 {\n      margin: 0;\n      padding: 0;\n    }\n\n    @media only screen and (max-width: 600px) {\n      .email-container {\n        width: 100% !important;\n      }\n\n      .content-section {\n        padding: 34px 28px !important;\n      }\n\n      .main-heading {\n        font-size: 35px !important;\n        line-height: 1.25 !important;\n      }\n\n      .body-text {\n        font-size: 18px !important;\n        line-height: 1.7 !important;\n      }\n\n      .logo-image {\n        max-width: 300px !important;\n      }\n\n      .booking-button {\n        display: block !important;\n        padding: 15px 20px !important;\n      }\n    }\n\n    @media (prefers-color-scheme: dark) {\n      .main-heading,\n      .section-heading,\n      .strong-text {\n        color: #ffffff !important;\n      }\n\n      .body-text,\n      .detail-text,\n      .footer-text {\n        color: #dce7f0 !important;\n      }\n\n      .summary-card,\n      .next-card {\n        border-color: #3b4f5d !important;\n      }\n    }\n\n    @media (prefers-color-scheme: light) {\n      .main-heading,\n      .section-heading,\n      .strong-text {\n        color: #18202a !important;\n      }\n\n      .body-text,\n      .detail-text,\n      .footer-text {\n        color: #3d4854 !important;\n      }\n\n      .summary-card,\n      .next-card {\n        border-color: #9ab8ca !important;\n      }\n    }\n  </style>\n</head>\n\n<body style=\"margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;\">\n\n  <table\n    role=\"presentation\"\n    width=\"100%\"\n    cellspacing=\"0\"\n    cellpadding=\"0\"\n    border=\"0\"\n    style=\"width:100%;\"\n  >\n    <tr>\n      <td align=\"center\" style=\"padding:20px 10px;\">\n\n        <table\n          class=\"email-container\"\n          role=\"presentation\"\n          width=\"680\"\n          cellspacing=\"0\"\n          cellpadding=\"0\"\n          border=\"0\"\n          style=\"\n            width:100%;\n            max-width:680px;\n            border-radius:16px;\n            overflow:hidden;\n          \"\n        >\n\n          <!-- Accent line -->\n          <tr>\n            <td\n              height=\"6\"\n              style=\"\n                height:6px;\n                background-color:#18a8c5;\n                font-size:0;\n                line-height:0;\n              \"\n            >\n              &nbsp;\n            </td>\n          </tr>\n\n          <!-- Logo section -->\n          <tr>\n            <td\n              align=\"center\"\n              style=\"\n                padding:34px 24px 28px;\n                text-align:center;\n              \"\n            >\n              <img\n                class=\"logo-image\"\n                src=\"https://example.com/logo.png\"\n                alt=\"Elevate Digital\"\n                width=\"310\"\n                style=\"\n                  display:block;\n                  width:100%;\n                  max-width:310px;\n                  height:auto;\n                  margin:0 auto;\n                  border:0;\n                \"\n              >\n            </td>\n          </tr>\n\n          <!-- Main content -->\n          <tr>\n            <td\n              class=\"content-section\"\n              style=\"\n                padding:38px 44px 42px;\n              \"\n            >\n\n              <h1\n                class=\"main-heading\"\n                style=\"\n                  margin:0 0 30px;\n                  font-size:42px;\n                  line-height:1.22;\n                  font-weight:700;\n                  text-align:left;\n                \"\n              >\n                Let’s discuss your marketing goals\n              </h1>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 24px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                Dear\n                <strong class=\"strong-text\">{{ $('Hot Lead Database').item.json.FullName }}</strong>,\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 24px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                Thank you again for contacting\n                <strong class=\"strong-text\">Elevate Digital</strong>.\n                Our team has now reviewed the information you shared about your business and marketing requirements.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 34px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                We would like to arrange a consultation call to learn more about your goals, discuss your current marketing priorities and explore the most suitable way for our team to support your business.\n              </p>\n\n              <!-- Enquiry summary -->\n              <table\n                class=\"summary-card\"\n                role=\"presentation\"\n                width=\"100%\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  width:100%;\n                  border:1px solid;\n                  border-radius:14px;\n                \"\n              >\n                <tr>\n                  <td style=\"padding:28px;\">\n\n                    <h2\n                      class=\"section-heading\"\n                      style=\"\n                        margin:0 0 22px;\n                        font-size:27px;\n                        line-height:1.3;\n                        font-weight:700;\n                      \"\n                    >\n                      Your enquiry summary\n                    </h2>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Company:</strong>\n                      {{ $('Hot Lead Database').item.json[\"Company Name\"] }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Industry:</strong>\n                      {{ $('Hot Lead Database').item.json.Industry }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Service required:</strong>\n                      {{ $('Hot Lead Database').item.json[\"Marketing Service Required\"] }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Estimated monthly budget:</strong>\n                      £{{ Number($('Hot Lead Database').item.json[\"Estimated Monthly Marketing Budget (£)\"] || 0).toLocaleString(\"en-GB\") }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Project timeline:</strong>\n                      {{ $('Hot Lead Database').item.json[\"Project Timeline\"] }}\n                    </p>\n\n                  </td>\n                </tr>\n              </table>\n\n              <!-- Consultation information -->\n              <table\n                class=\"next-card\"\n                role=\"presentation\"\n                width=\"100%\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  width:100%;\n                  margin-top:26px;\n                  border-left:5px solid #18a8c5;\n                  border-top:1px solid;\n                  border-right:1px solid;\n                  border-bottom:1px solid;\n                  border-radius:12px;\n                \"\n              >\n                <tr>\n                  <td style=\"padding:27px;\">\n\n                    <h2\n                      class=\"section-heading\"\n                      style=\"\n                        margin:0 0 18px;\n                        font-size:25px;\n                        line-height:1.3;\n                        font-weight:700;\n                      \"\n                    >\n                      What we’ll discuss\n                    </h2>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 13px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • Your current marketing goals and priorities.\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 13px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • The challenges or opportunities your business is currently facing.\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • The services, strategy and next steps that may be most suitable for your business.\n                    </p>\n\n                  </td>\n                </tr>\n              </table>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:32px 0 24px;\n                  font-size:18px;\n                  line-height:1.75;\n                \"\n              >\n                Please use the button below to choose a convenient date and time for your consultation.\n              </p>\n\n              <!-- Booking button -->\n              <table\n                role=\"presentation\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  margin:0 auto 32px;\n                \"\n              >\n                <tr>\n                  <td\n                    align=\"center\"\n                    style=\"\n                      background-color:#18a8c5;\n                      border-radius:8px;\n                    \"\n                  >\n                    <a\n                      class=\"booking-button\"\n                      href=\"YOUR_BOOKING_LINK_HERE\"\n                      target=\"_blank\"\n                      style=\"\n                        display:inline-block;\n                        padding:16px 34px;\n                        color:#ffffff;\n                        font-size:18px;\n                        line-height:1.2;\n                        font-weight:700;\n                        text-decoration:none;\n                        border-radius:8px;\n                      \"\n                    >\n                      Book Your Consultation\n                    </a>\n                  </td>\n                </tr>\n              </table>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 22px;\n                  font-size:18px;\n                  line-height:1.75;\n                \"\n              >\n                Once you have selected a time, you will receive a separate confirmation containing the meeting details.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 22px;\n                  font-size:18px;\n                  line-height:1.75;\n                \"\n              >\n                If you have any questions before the consultation, simply reply to this email and a member of our team will be happy to assist you.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0;\n                  font-size:18px;\n                  line-height:1.7;\n                \"\n              >\n                We look forward to speaking with you.<br><br>\n                Kind regards,<br>\n                <strong class=\"strong-text\">The Elevate Digital Team</strong>\n              </p>\n\n            </td>\n          </tr>\n\n          <!-- Footer -->\n          <tr>\n            <td\n              align=\"center\"\n              style=\"\n                padding:25px 20px;\n                border-top:1px solid #18a8c5;\n              \"\n            >\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0 0 6px;\n                  font-size:16px;\n                  font-weight:700;\n                \"\n              >\n                Elevate Digital\n              </p>\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0 0 10px;\n                  font-size:14px;\n                  line-height:1.6;\n                \"\n              >\n                Elevating Brands. Driving Growth.\n              </p>\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0;\n                  font-size:12px;\n                  line-height:1.6;\n                \"\n              >\n                © 2026 Elevate Digital. All rights reserved.\n              </p>\n\n            </td>\n          </tr>\n\n        </table>\n\n      </td>\n    </tr>\n  </table>\n\n</body>\n</html>",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "Elevate  Digital"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1744,
+        -272
+      ],
+      "id": "570df2d5-4c03-4aaa-a8e6-6c9345ab13fa",
+      "name": "Follow-Up Email"
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "workspace": "REPLACE_WITH_WORKSPACE",
+        "name": "={{ \" New Lead - \" + $('Warm Lead Database').item.json.FullName }}",
+        "otherProperties": {
+          "assignee": "REPLACE_WITH_ASANA_ASSIGNEE_ID",
+          "due_on": "2026-07-16T00:00:00",
+          "notes": "=🔥 WARM LEAD\n\nLead Name: {{ $('Warm Lead Database').item.json.FullName }}\n\nCompany: {{ $('Warm Lead Database').item.json['Company Name'] }}\n\nEmail: {{ $('Warm Lead Database').item.json.Email }}\n\nPhone: {{ $('Warm Lead Database').item.json['Phone Number'] }}\n\nWebsite: {{ $('Warm Lead Database').item.json['Company Website'] }}\n\nIndustry: {{ $('Warm Lead Database').item.json.Industry }}\n\nCompany Size: {{ $('Warm Lead Database').item.json['Company Size'] }}\n\nMarketing Service Required:\n{{ $('Warm Lead Database').item.json['Marketing Service Required'] }}\n\nEstimated Monthly Budget:\n£{{ Number($('Warm Lead Database').item.json['Estimated Monthly Marketing Budget (£)']).toLocaleString('en-GB') }}\n\nProject Timeline:\n{{ $('Warm Lead Database').item.json['Project Timeline'] }}\n\nLead Score:\n{{ $('Warm Lead Database').item.json.LeadScore }}\n\nLead Category:\n{{ $('Warm Lead Database').item.json.LeadCategory }}\n\nAssigned To:\n{{ $('Warm Lead Database').item.json['Assigned to'] }}\n\nLead Source:\n{{ $('Warm Lead Database').item.json['Lead Source'] }}",
+          "projects": [
+            "1216582709486109"
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.asana",
+      "typeVersion": 1,
+      "position": [
+        1376,
+        0
+      ],
+      "id": "c2512d4d-f821-4d31-8259-28c35f058625",
+      "name": "Follow-up Task Warm"
+    },
+    {
+      "parameters": {
+        "unit": "hours"
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1552,
+        0
+      ],
+      "id": "50d807e1-60d0-4d28-967f-94124decfd67",
+      "name": "Follow-Up Delay Warm"
+    },
+    {
+      "parameters": {
+        "resource": "channelMessage",
+        "teamId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_TEAM_ID",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital"
+        },
+        "channelId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_CHANNEL_ID",
+          "mode": "id",
+          "cachedResultName": "Warm Lead"
+        },
+        "contentType": "html",
+        "message": "=<h2>🔥 New Warm Lead Received</h2>\n\n<hr>\n\n<b>Lead Details</b><br><br>\n\n<b>Name:</b> {{ $('Warm Lead Database').item.json.FullName }}<br>\n<b>Company:</b> {{ $('Warm Lead Database').item.json['Company Name'] }}<br>\n<b>Email:</b> {{ $('Warm Lead Database').item.json.Email }}<br>\n<b>Phone:</b> {{ $('Warm Lead Database').item.json['Phone Number'] }}<br>\n<b>Industry:</b> {{ $('Warm Lead Database').item.json.Industry }}<br>\n<b>Company Size:</b> {{ $('Warm Lead Database').item.json['Company Size'] }}<br>\n<hr>\n<b>Marketing Requirements</b><br><br>\n<b>Service:</b> {{ $('Warm Lead Database').item.json['Marketing Service Required'] }}<br>\n<b>Budget:</b> £{{ Number($('Warm Lead Database').item.json['Estimated Monthly Marketing Budget (£)']).toLocaleString('en-GB') }}<br>\n<b>Timeline:</b> {{ $('Warm Lead Database').item.json['Project Timeline'] }}<br>\n<hr>\n<b>Lead Assessment</b><br><br>\n<b>Lead Score:</b> {{ $('Warm Lead Database').item.json.LeadScore }}<br>\n<b>Lead Category:</b> {{ $('Warm Lead Database').item.json.LeadCategory }}<br>\n<b>Assigned To:</b> {{ $('Warm Lead Database').item.json['Assigned to'] }}<br>\n\n<hr>\n\nThis lead has been categorised as a <b>Warm Lead</b> and has been added to the <b>Warm Lead Database</b> for review by the marketing team.",
+        "options": {
+          "includeLinkToWorkflow": false
+        }
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        0
+      ],
+      "id": "2940413a-4e0e-4fe1-abec-509b8e24a642",
+      "name": "Teams Alert Warm"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.Email }}",
+        "subject": "We’ve Received Your Marketing Enquiry \n Elevate Digital",
+        "message": "=<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"UTF-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">   <title>Elevate Digital Enquiry Confirmation</title>    <style>     body,     table,     td,     p,     h1,     h2 {       margin: 0;       padding: 0;     }      @media only screen and (max-width: 600px) {       .email-container {         width: 100% !important;       }        .content-section {         padding: 34px 28px !important;       }        .main-heading {         font-size: 35px !important;         line-height: 1.25 !important;       }        .body-text {         font-size: 18px !important;         line-height: 1.7 !important;       }        .logo-image {         max-width: 300px !important;       }     }      @media (prefers-color-scheme: dark) {       .main-heading,       .section-heading,       .strong-text {         color: #ffffff !important;       }        .body-text,       .detail-text,       .footer-text {         color: #dce7f0 !important;       }        .summary-card,       .next-card {         border-color: #3b4f5d !important;       }     }      @media (prefers-color-scheme: light) {       .main-heading,       .section-heading,       .strong-text {         color: #18202a !important;       }        .body-text,       .detail-text,       .footer-text {         color: #3d4854 !important;       }        .summary-card,       .next-card {         border-color: #9ab8ca !important;       }     }   </style> </head>  <body style=\"margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;\">    <table     role=\"presentation\"     width=\"100%\"     cellspacing=\"0\"     cellpadding=\"0\"     border=\"0\"     style=\"width:100%;\"   >     <tr>       <td align=\"center\" style=\"padding:20px 10px;\">          <table           class=\"email-container\"           role=\"presentation\"           width=\"680\"           cellspacing=\"0\"           cellpadding=\"0\"           border=\"0\"           style=\"             width:100%;             max-width:680px;             border-radius:16px;             overflow:hidden;           \"         >            <!-- Accent line -->           <tr>             <td               height=\"6\"               style=\"                 height:6px;                 background-color:#18a8c5;                 font-size:0;                 line-height:0;               \"             >               &nbsp;             </td>           </tr>            <!-- Logo section -->           <tr>             <td               align=\"center\"               style=\"                 padding:34px 24px 28px;                 text-align:center;               \"             >               <img                 class=\"logo-image\"                 src=\"https://example.com/logo.png\"                 alt=\"Elevate Digital\"                 width=\"310\"                 style=\"                   display:block;                   width:100%;                   max-width:310px;                   height:auto;                   margin:0 auto;                   border:0;                 \"               >             </td>           </tr>            <!-- Main content -->           <tr>             <td               class=\"content-section\"               style=\"                 padding:38px 44px 42px;               \"             >                <h1                 class=\"main-heading\"                 style=\"                   margin:0 0 30px;                   font-size:42px;                   line-height:1.22;                   font-weight:700;                   text-align:left;                 \"               >                 We’ve received your marketing enquiry               </h1>                <p                 class=\"body-text\"                 style=\"                   margin:0 0 24px;                   font-size:19px;                   line-height:1.75;                 \"               >                 Dear <strong class=\"strong-text\">{{ $json.FullName }}</strong>,               </p>                <p                 class=\"body-text\"                 style=\"                   margin:0 0 24px;                   font-size:19px;                   line-height:1.75;                 \"               >                 Thank you for contacting                 <strong class=\"strong-text\">Elevate Digital</strong>.                 We have successfully received and recorded the information you shared about your business and current marketing requirements.               </p>                <p                 class=\"body-text\"                 style=\"                   margin:0 0 34px;                   font-size:19px;                   line-height:1.75;                 \"               >                 Our team will review your enquiry to better understand your goals, priorities and the type of support that may be most suitable for your business. Once the review is complete, a member of our team will contact you with the appropriate next steps.               </p>                <!-- Enquiry summary -->               <table                 class=\"summary-card\"                 role=\"presentation\"                 width=\"100%\"                 cellspacing=\"0\"                 cellpadding=\"0\"                 border=\"0\"                 style=\"                   width:100%;                   border:1px solid;                   border-radius:14px;                 \"               >                 <tr>                   <td style=\"padding:28px;\">                      <h2                       class=\"section-heading\"                       style=\"                         margin:0 0 22px;                         font-size:27px;                         line-height:1.3;                         font-weight:700;                       \"                     >                       Your enquiry summary                     </h2>                      <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">                       <strong class=\"strong-text\">Company:</strong>                       {{ $json[\"Company Name\"] }}                     </p>                      <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">                       <strong class=\"strong-text\">Industry:</strong>                       {{ $json.Industry }}                     </p>                      <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">                       <strong class=\"strong-text\">Service required:</strong>                       {{ $json[\"Marketing Service Required\"] }}                     </p>                      <p class=\"detail-text\" style=\"margin:0 0 14px; font-size:17px; line-height:1.65;\">                       <strong class=\"strong-text\">Estimated monthly budget:</strong>                       £{{ $json['Estimated Monthly Marketing Budget (£)'] }}                 </p>                      <p class=\"detail-text\" style=\"margin:0; font-size:17px; line-height:1.65;\">                       <strong class=\"strong-text\">Project timeline:</strong>                       {{ $json[\"Project Timeline\"] }}                     </p>                    </td>                 </tr>               </table>                <!-- What happens next -->               <table                 class=\"next-card\"                 role=\"presentation\"                 width=\"100%\"                 cellspacing=\"0\"                 cellpadding=\"0\"                 border=\"0\"                 style=\"                   width:100%;                   margin-top:26px;                   border-left:5px solid #18a8c5;                   border-top:1px solid;                   border-right:1px solid;                   border-bottom:1px solid;                   border-radius:12px;                 \"               >                 <tr>                   <td style=\"padding:27px;\">                      <h2                       class=\"section-heading\"                       style=\"                         margin:0 0 18px;                         font-size:25px;                         line-height:1.3;                         font-weight:700;                       \"                     >                       What happens next?                     </h2>                      <p class=\"detail-text\" style=\"margin:0 0 13px; font-size:17px; line-height:1.65;\">                       • Our team will review the information provided in your enquiry.                     </p>                      <p class=\"detail-text\" style=\"margin:0 0 13px; font-size:17px; line-height:1.65;\">                       • We’ll consider your marketing goals, priorities, budget and preferred timeline.                     </p>                      <p class=\"detail-text\" style=\"margin:0; font-size:17px; line-height:1.65;\">                       • A member of our team will contact you after the review with the most appropriate next step.                     </p>                    </td>                 </tr>               </table>                <p                 class=\"body-text\"                 style=\"                   margin:32px 0 22px;                   font-size:18px;                   line-height:1.75;                 \"               >                 We appreciate your interest in Elevate Digital and look forward to exploring how we may be able to support your business.               </p>                <p                 class=\"body-text\"                 style=\"                   margin:0;                   font-size:18px;                   line-height:1.7;                 \"               >                 Kind regards,<br>                 <strong class=\"strong-text\">The Elevate Digital Team</strong>               </p>              </td>           </tr>            <!-- Footer -->           <tr>             <td               align=\"center\"               style=\"                 padding:25px 20px;                 border-top:1px solid #18a8c5;               \"             >                <p                 class=\"footer-text\"                 style=\"                   margin:0 0 6px;                   font-size:16px;                   font-weight:700;                 \"               >                 Elevate Digital               </p>                <p                 class=\"footer-text\"                 style=\"                   margin:0 0 10px;                   font-size:14px;                   line-height:1.6;                 \"               >                 Elevating Brands. Driving Growth.               </p>                <p                 class=\"footer-text\"                 style=\"                   margin:0;                   font-size:12px;                   line-height:1.6;                 \"               >                 © 2026 Elevate Digital. All rights reserved.               </p>              </td>           </tr>          </table>        </td>     </tr>   </table>  </body> </html>",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "Elevate Digital"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1040,
+        0
+      ],
+      "id": "0ecee5f0-a8cd-40fb-a564-bd6d012efa88",
+      "name": "Confirmation Email Warm"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Warm Lead Database').item.json.Email }}",
+        "subject": "Your Marketing Consultation Is Ready – Let's Take the Next Step",
+        "message": "=<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"UTF-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">   <title>Elevate Digital Marketing Consultation</title>    <style>     body,     table,     td,     p,     h1,     h2 {       margin: 0;       padding: 0;     }      @media only screen and (max-width: 600px) {       .email-container {         width: 100% !important;       }        .content-section {         padding: 34px 28px !important;       }        .main-heading {         font-size: 35px !important;         line-height: 1.25 !important;       }        .body-text {         font-size: 18px !important;         line-height: 1.7 !important;       }        .logo-image {         max-width: 300px !important;       }     }      @media (prefers-color-scheme: dark) {       .main-heading,       .section-heading,       .strong-text {         color: #ffffff !important;       }        .body-text,       .detail-text,       .footer-text {         color: #dce7f0 !important;       }        .summary-card,       .next-card {         border-color: #3b4f5d !important;       }     }      @media (prefers-color-scheme: light) {       .main-heading,       .section-heading,       .strong-text {         color: #18202a !important;       }        .body-text,       .detail-text,       .footer-text {         color: #3d4854 !important;       }        .summary-card,       .next-card {         border-color: #9ab8ca !important;       }     }   </style> </head>  <body style=\"margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;\">  <table role=\"presentation\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\" border=\"0\"> <tr> <td align=\"center\" style=\"padding:20px 10px;\">  <table class=\"email-container\" role=\"presentation\" width=\"680\" cellspacing=\"0\" cellpadding=\"0\" border=\"0\" style=\"width:100%;max-width:680px;border-radius:16px;overflow:hidden;\">  <tr> <td height=\"6\" style=\"height:6px;background-color:#18a8c5;font-size:0;line-height:0;\">&nbsp;</td> </tr>  <tr> <td align=\"center\" style=\"padding:34px 24px 28px;\"> <img class=\"logo-image\" src=\"https://example.com/logo.png\" alt=\"Elevate Digital\" width=\"310\" style=\"display:block;width:100%;max-width:310px;height:auto;margin:0 auto;border:0;\"> </td> </tr>  <tr> <td class=\"content-section\" style=\"padding:38px 44px 42px;\">  <h1 class=\"main-heading\" style=\"margin:0 0 30px;font-size:42px;line-height:1.22;font-weight:700;\"> Let's Take the Next Step Together </h1>  <p class=\"body-text\" style=\"margin:0 0 24px;font-size:19px;line-height:1.75;\"> Dear <strong class=\"strong-text\">{{ $('Warm Lead Database').item.json.FullName }}</strong>, </p>  <p class=\"body-text\" style=\"margin:0 0 24px;font-size:19px;line-height:1.75;\"> Thank you again for your interest in <strong class=\"strong-text\">Elevate Digital</strong>. Our team has now completed an initial review of your enquiry and we'd love to learn more about your business and marketing goals. </p>  <p class=\"body-text\" style=\"margin:0 0 34px;font-size:19px;line-height:1.75;\"> We believe a short consultation will help us better understand your objectives and recommend the most suitable marketing strategy for your business. During the consultation, we'll discuss your goals, answer your questions and explain how we can support your growth. </p>  <table class=\"summary-card\" role=\"presentation\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\" border=\"0\" style=\"width:100%;border:1px solid;border-radius:14px;\"> <tr> <td style=\"padding:28px;\">  <h2 class=\"section-heading\" style=\"margin:0 0 22px;font-size:27px;font-weight:700;\"> Consultation Summary </h2>  <p class=\"detail-text\" style=\"margin:0 0 14px;font-size:17px;line-height:1.65;\"> <strong class=\"strong-text\">Company:</strong> {{ $('Warm Lead Database').item.json['Company Name'] }} </p>  <p class=\"detail-text\" style=\"margin:0 0 14px;font-size:17px;line-height:1.65;\"> <strong class=\"strong-text\">Industry:</strong> {{ $('Warm Lead Database').item.json.Industry }} </p>  <p class=\"detail-text\" style=\"margin:0 0 14px;font-size:17px;line-height:1.65;\"> <strong class=\"strong-text\">Marketing Service:</strong> {{ $('Warm Lead Database').item.json['Marketing Service Required'] }} </p>  <p class=\"detail-text\" style=\"margin:0 0 14px;font-size:17px;line-height:1.65;\"> <strong class=\"strong-text\">Estimated Monthly Budget:</strong> £{{ Number($('Warm Lead Database').item.json['Estimated Monthly Marketing Budget (£)']).toLocaleString(\"en-GB\") }} </p>  <p class=\"detail-text\" style=\"margin:0;font-size:17px;line-height:1.65;\"> <strong class=\"strong-text\">Project Timeline:</strong> {{ $('Warm Lead Database').item.json['Project Timeline'] }} </p>  </td> </tr> </table>  <table class=\"next-card\" role=\"presentation\" width=\"100%\" cellspacing=\"0\" cellpadding=\"0\" border=\"0\" style=\"width:100%;margin-top:26px;border-left:5px solid #18a8c5;border-top:1px solid;border-right:1px solid;border-bottom:1px solid;border-radius:12px;\"> <tr> <td style=\"padding:27px;\">  <h2 class=\"section-heading\" style=\"margin:0 0 18px;font-size:25px;font-weight:700;\"> What Happens Next? </h2>  <p class=\"detail-text\" style=\"margin:0 0 13px;font-size:17px;line-height:1.65;\"> • We'll arrange a consultation at a convenient time for you. </p>  <p class=\"detail-text\" style=\"margin:0 0 13px;font-size:17px;line-height:1.65;\"> • We'll discuss your business goals, current challenges and marketing priorities. </p>  <p class=\"detail-text\" style=\"margin:0;font-size:17px;line-height:1.65;\"> • We'll recommend practical marketing solutions tailored to your business needs. </p>  </td> </tr> </table>  <p class=\"body-text\" style=\"margin:32px 0 22px;font-size:18px;line-height:1.75;\"> If you have any questions before we get in touch, simply reply to this email. We'd be delighted to help. </p>  <p class=\"body-text\" style=\"margin:0;font-size:18px;line-height:1.7;\"> Kind regards,<br> <strong class=\"strong-text\">The Elevate Digital Team</strong> </p>  </td> </tr>  <tr> <td align=\"center\" style=\"padding:25px 20px;border-top:1px solid #18a8c5;\">  <p class=\"footer-text\" style=\"margin:0 0 6px;font-size:16px;font-weight:700;\"> Elevate Digital </p>  <p class=\"footer-text\" style=\"margin:0 0 10px;font-size:14px;line-height:1.6;\"> Elevating Brands. Driving Growth. </p>  <p class=\"footer-text\" style=\"margin:0;font-size:12px;line-height:1.6;\"> © 2026 Elevate Digital. All rights reserved. </p>  </td> </tr>  </table>  </td> </tr> </table>  </body> </html>",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "Elevate Digital"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1744,
+        0
+      ],
+      "id": "36bcaabf-0b41-44c8-bc36-142e74deb803",
+      "name": "Follow-Up Email Warm"
+    },
+    {
+      "parameters": {
+        "authentication": "airtableOAuth2Api",
+        "operation": "create",
+        "base": {
+          "__rl": true,
+          "value": "REPLACE_WITH_BASE",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital CRM"
+        },
+        "table": {
+          "__rl": true,
+          "value": "REPLACE_WITH_TABLE",
+          "mode": "id",
+          "cachedResultName": "Leads"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Lead Name": "={{ $('Warm Lead Database').item.json.FullName }}",
+            "Status": "Todo",
+            "Company": "={{ $('Warm Lead Database').item.json['Company Name'] }}",
+            "Business Email": "={{ $('Warm Lead Database').item.json.Email }}",
+            "Phone Number": "={{ $('Warm Lead Database').item.json['Phone Number'] }}",
+            "Industry": "={{ $('Warm Lead Database').item.json.Industry }}",
+            "Company Size": "={{ $('Warm Lead Database').item.json['Company Size'] }}",
+            "Marketing Service Required": "={{ $('Warm Lead Database').item.json['Marketing Service Required'] }}",
+            "Estimated Monthly Marketing Budget (£)": "={{ $('Warm Lead Database').item.json['Estimated Monthly Marketing Budget (£)'] }}",
+            "Project Timline": "={{ $('Warm Lead Database').item.json['Project Timeline'] }}",
+            "Lead Score": "={{ $('Warm Lead Database').item.json.LeadScore }}",
+            "Lead Temprature": "={{ $('Warm Lead Database').item.json.LeadCategory }}",
+            "CRM Status": "New Enquiry",
+            "Assigned To": "={{ $('Warm Lead Database').item.json['Assigned to'] }}",
+            "Last Follow-Up Date": "2026-07-15T00:00:00",
+            "Date Recieved": "={{ DateTime.fromFormat(\n  $('Warm Lead Database').item.json['Submission Date'],\n  'dd/MM/yyyy HH:mm:ss'\n).toISO() }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Lead Name",
+              "displayName": "Lead Name",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Assignee",
+              "displayName": "Assignee",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
+                {
+                  "name": "Todo",
+                  "value": "Todo"
+                },
+                {
+                  "name": "In progress",
+                  "value": "In progress"
+                },
+                {
+                  "name": "Done",
+                  "value": "Done"
+                }
+              ],
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Attachments",
+              "displayName": "Attachments",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "array",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Attachment Summary",
+              "displayName": "Attachment Summary",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Business Email",
+              "displayName": "Business Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Company Size",
+              "displayName": "Company Size",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Marketing Service Required",
+              "displayName": "Marketing Service Required",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Estimated Monthly Marketing Budget (£)",
+              "displayName": "Estimated Monthly Marketing Budget (£)",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Project Timline",
+              "displayName": "Project Timline",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Lead Score",
+              "displayName": "Lead Score",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Lead Temprature",
+              "displayName": "Lead Temprature",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "CRM Status",
+              "displayName": "CRM Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
+                {
+                  "name": "New Enquiry",
+                  "value": "New Enquiry"
+                },
+                {
+                  "name": "Follow-Up Sent",
+                  "value": "Follow-Up Sent"
+                },
+                {
+                  "name": "Consultation Booked",
+                  "value": "Consultation Booked"
+                },
+                {
+                  "name": "Proposal Sent",
+                  "value": "Proposal Sent"
+                },
+                {
+                  "name": "Won",
+                  "value": "Won"
+                },
+                {
+                  "name": "Lost",
+                  "value": "Lost"
+                }
+              ],
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Assigned To",
+              "displayName": "Assigned To",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Date Recieved",
+              "displayName": "Date Recieved",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Last Follow-Up Date",
+              "displayName": "Last Follow-Up Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        1920,
+        0
+      ],
+      "id": "06723e90-86ef-4de2-a15f-4180cd240837",
+      "name": "CRM Record Warm"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.Email }}",
+        "subject": "We’ve Received Your Marketing Enquiry \n Elevate Digital",
+        "message": "=<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"UTF-8\">   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">   <title>Elevate Digital Enquiry Confirmation</title>    <style>     body,     table,     td,     p,     h1,     h2 {       margin: 0;       padding: 0;     }      @media only screen and (max-width: 600px) {       .email-container {         width: 100% !important;       }        .content-section {         padding: 34px 28px !important;       }        .main-heading {         font-size: 35px !important;         line-height: 1.25 !important;       }        .body-text {         font-size: 18px !important;         line-height: 1.7 !important;       }        .logo-image {         max-width: 300px !important;       }     }      @media (prefers-color-scheme: dark) {       .main-heading,       .section-heading,       .strong-text {         color: #ffffff !important;       }        .body-text,       .detail-text,       .footer-text {         color: #dce7f0 !important;       }        .summary-card,       .next-card {         border-color: #3b4f5d !important;       }     }      @media (prefers-color-scheme: light) {       .main-heading,       .section-heading,       .strong-text {         color: #18202a !important;       }        .body-text,       .detail-text,       .footer-text {         color: #3d4854 !important;       }        .summary-card,       .next-card {         border-color: #9ab8ca !important;       }     }   </style> </head>  <body style=\"margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;\">    <table     role=\"presentation\"     width=\"100%\"     cellspacing=\"0\"     cellpadding=\"0\"     border=\"0\"     style=\"width:100%;\"   >     <tr>       <td align=\"center\" style=\"padding:20px 10px;\">          <table           class=\"email-container\"           role=\"presentation\"           width=\"680\"           cellspacing=\"0\"           cellpadding=\"0\"           border=\"0\"           style=\"             width:100%;             max-width:680px;             border-radius:16px;             overflow:hidden;           \"         >            <!-- Accent line -->           <tr>             <td               height=\"6\"               style=\"                 height:6px;                 background-color:#18a8c5;                 font-size:0;                 line-height:0;               \"             >               &nbsp;             </td>           </tr>            <!-- Logo section -->           <tr>             <td               align=\"center\"               style=\"                 padding:34px 24px 28px;                 text-align:center;               \"             >               <img                 class=\"logo-image\"                 src=\"https://example.com/logo.png\"                 alt=\"Elevate Digital\"                 width=\"310\"                 style=\"                   display:block;                   width:100%;                   max-width:310px;                   height:auto;                   margin:0 auto;                   border:0;                 \"               >             </td>           </tr>            <!-- Main content -->           <tr>             <td               class=\"content-section\"               style=\"                 padding:38px 44px 42px;               \"             >                <h1                 class=\"main-heading\"                 style=\"                   margin:0 0 30px;                   font-size:42px;                   line-height:1.22;                   font-weight:700;                   text-align:left;                 \"               >                 We’ve received your marketing enquiry               </h1>                <p                 class=\"body-text\"                 style=\"                   margin:0 0 24px;                   font-size:19px;                   line-height:1.75;                 \"               >                 Dear <strong class=\"strong-text\">{{ $json.FullName }}</strong>,               </p>                <p                 class=\"body-text\"                 style=\"                   margin:0 0 24px;                   font-size:19px;                   line-height:1.75;                 \"               >                 Thank you for contacting                 <strong class=\"strong-text\">Elevate Digital</strong>.                 We have successfully received and recorded the information you provided about your business and marketing requirements.               </p>                <p                 class=\"body-text\"                 style=\"                   margin:0 0 34px;                   font-size:19px;                   line-height:1.75;                 \"               >                 Our team will review your enquiry and consider the information you submitted. We will then determine the most appropriate way to support your current marketing needs and contact you with an update.               </p>                <!-- Enquiry summary -->               <table                 class=\"summary-card\"                 role=\"presentation\"                 width=\"100%\"                 cellspacing=\"0\"                 cellpadding=\"0\"                 border=\"0\"                 style=\"                   width:100%;                   border:1px solid;                   border-radius:14px;                 \"               >                 <tr>                   <td style=\"padding:28px;\">                      <h2                       class=\"section-heading\"                       style=\"                         margin:0 0 22px;                         font-size:27px;                         line-height:1.3;                         font-weight:700;                       \"                     >                       Your enquiry summary                     </h2>                      <p                       class=\"detail-text\"                       style=\"                         margin:0 0 14px;                         font-size:17px;                         line-height:1.65;                       \"                     >                       <strong class=\"strong-text\">Company:</strong>                    {{ $json['Company Name'] }}                        </p>                      <p                       class=\"detail-text\"                       style=\"                         margin:0 0 14px;                         font-size:17px;                         line-height:1.65;                       \"                     >                       <strong class=\"strong-text\">Industry:</strong>                       {{ $json.Industry }}                     </p>                      <p                       class=\"detail-text\"                       style=\"                         margin:0 0 14px;                         font-size:17px;                         line-height:1.65;                       \"                     >                       <strong class=\"strong-text\">Service required:</strong>                         {{ $json['Marketing Service Required'] }}                  </p>                      <p                       class=\"detail-text\"                       style=\"                         margin:0 0 14px;                         font-size:17px;                         line-height:1.65;                       \"                     >                       <strong class=\"strong-text\">Estimated monthly budget:</strong>                       £{{ $json['Estimated Monthly Marketing Budget (£)'] }}                     </p>                      <p                       class=\"detail-text\"                       style=\"                         margin:0;                         font-size:17px;                         line-height:1.65;                       \"                     >                       <strong class=\"strong-text\">Project timeline:</strong>                           {{ $json['Project Timeline'] }}                 </p>                    </td>                 </tr>               </table>                <!-- What happens next -->               <table                 class=\"next-card\"                 role=\"presentation\"                 width=\"100%\"                 cellspacing=\"0\"                 cellpadding=\"0\"                 border=\"0\"                 style=\"                   width:100%;                   margin-top:26px;                   border-left:5px solid #18a8c5;                   border-top:1px solid;                   border-right:1px solid;                   border-bottom:1px solid;                   border-radius:12px;                 \"               >                 <tr>                   <td style=\"padding:27px;\">                      <h2                       class=\"section-heading\"                       style=\"                         margin:0 0 18px;                         font-size:25px;                         line-height:1.3;                         font-weight:700;                       \"                     >                       What happens next?                     </h2>                      <p                       class=\"detail-text\"                       style=\"                         margin:0 0 13px;                         font-size:17px;                         line-height:1.65;                       \"                     >                       • Our team will review the information provided in your enquiry.                     </p>                      <p                       class=\"detail-text\"                       style=\"                         margin:0 0 13px;                         font-size:17px;                         line-height:1.65;                       \"                     >                       • We’ll consider your current priorities, budget and preferred timeline.                     </p>                      <p                       class=\"detail-text\"                       style=\"                         margin:0;                         font-size:17px;                         line-height:1.65;                       \"                     >                       • We will contact you with an update once the review has been completed.                     </p>                    </td>                 </tr>               </table>                <p                 class=\"body-text\"                 style=\"                   margin:32px 0 22px;                   font-size:18px;                   line-height:1.75;                 \"               >                 We appreciate your interest in Elevate Digital and thank you for taking the time to share information about your business.               </p>                <p                 class=\"body-text\"                 style=\"                   margin:0;                   font-size:18px;                   line-height:1.7;                 \"               >                 Kind regards,<br>                 <strong class=\"strong-text\">The Elevate Digital Team</strong>               </p>              </td>           </tr>            <!-- Footer -->           <tr>             <td               align=\"center\"               style=\"                 padding:25px 20px;                 border-top:1px solid #18a8c5;               \"             >                <p                 class=\"footer-text\"                 style=\"                   margin:0 0 6px;                   font-size:16px;                   font-weight:700;                 \"               >                 Elevate Digital               </p>                <p                 class=\"footer-text\"                 style=\"                   margin:0 0 10px;                   font-size:14px;                   line-height:1.6;                 \"               >                 Elevating Brands. Driving Growth.               </p>                <p                 class=\"footer-text\"                 style=\"                   margin:0;                   font-size:12px;                   line-height:1.6;                 \"               >                 © 2026 Elevate Digital. All rights reserved.               </p>              </td>           </tr>          </table>        </td>     </tr>   </table>  </body> </html>",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "Elevate Digital"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1024,
+        272
+      ],
+      "id": "f6c10309-b800-4df2-8d7b-a24b44d61f83",
+      "name": "Confirmation Email Cold"
+    },
+    {
+      "parameters": {
+        "resource": "channelMessage",
+        "teamId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_TEAM_ID",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital"
+        },
+        "channelId": {
+          "__rl": true,
+          "value": "REPLACE_WITH_CHANNEL_ID",
+          "mode": "id",
+          "cachedResultName": "Cold Leads"
+        },
+        "contentType": "html",
+        "message": "=<h2>🧊 New Cold Lead Received</h2>\n\n<hr>\n\n<b>Lead Details</b><br><br>\n\n<b>Lead Name:</b> {{ $('Cold Lead Database').item.json.FullName }}<br>\n\n<b>Company:</b> {{ $('Cold Lead Database').item.json['Company Name'] }}<br>\n\n<b>Email:</b> {{ $('Cold Lead Database').item.json.Email }}<br>\n\n<b>Phone:</b> {{ $('Cold Lead Database').item.json['Phone Number'] }}<br>\n\n<b>Website:</b> {{ $('Cold Lead Database').item.json.Industry }}<br>\n\n<b>Industry:</b> {{ $('Cold Lead Database').item.json.Industry }}<br>\n\n<b>Company Size:</b> {{ $('Cold Lead Database').item.json['Company Size'] }}<br>\n\n<b>Marketing Service Required:</b> {{ $('Cold Lead Database').item.json['Marketing Service Required'] }}<br>\n\n<b>Estimated Monthly Budget:</b> £{{ $('Cold Lead Database').item.json['Estimated Monthly Marketing Budget (£)'] }}<br>\n\n<b>Project Timeline:</b> {{ $('Cold Lead Database').item.json['Project Timeline'] }}<br>\n\n<b>Lead Score:</b> {{ $('Cold Lead Database').item.json.LeadScore }}<br>\n\n<b>Lead Category:</b> {{ $('Cold Lead Database').item.json.LeadCategory }}<br>\n\n<b>Assigned To:</b> {{ $('Cold Lead Database').item.json['Assigned to'] }}<br>\n\n<b>Lead Source:</b> {{ $('Cold Lead Database').item.json['Lead Source'] }}<br>\n\n<hr>\n\n⚪ <b>Cold Lead Action Required</b><br><br>\n\n• Review the enquiry details.<br>\n• Keep the lead in the nurture pipeline.<br>\n• Continue with scheduled follow-up emails.<br>\n• Monitor for future engagement or changes in buying intent.",
+        "options": {
+          "includeLinkToWorkflow": false
+        }
+      },
+      "type": "n8n-nodes-base.microsoftTeams",
+      "typeVersion": 2,
+      "position": [
+        1200,
+        272
+      ],
+      "id": "09af366b-63e1-498c-9446-6b2b4d8c46ea",
+      "name": "Team Alert Cold"
+    },
+    {
+      "parameters": {
+        "authentication": "oAuth2",
+        "workspace": "REPLACE_WITH_WORKSPACE",
+        "name": "={{ \" New Lead - \" + $('Cold Lead Database').item.json.FullName }}",
+        "otherProperties": {
+          "assignee": "REPLACE_WITH_ASANA_ASSIGNEE_ID",
+          "due_on": "2026-07-18T00:00:00",
+          "notes": "=🧊 COLD LEAD\n\nLead Name: {{ $('Cold Lead Database').item.json.FullName }}\n\nCompany: {{ $('Cold Lead Database').item.json['Company Name'] }}\n\nEmail: {{ $('Cold Lead Database').item.json.Email }}\n\nPhone: {{ $('Cold Lead Database').item.json['Phone Number'] }}\n\nWebsite: {{ $('Cold Lead Database').item.json['Company Website'] }}\n\nIndustry: {{ $('Cold Lead Database').item.json.Industry }}\n\nCompany Size: {{ $('Cold Lead Database').item.json['Company Size'] }}\n\nMarketing Service Required:\n{{ $('Cold Lead Database').item.json['Marketing Service Required'] }}\n\nEstimated Monthly Budget:\n£{{ Number($('Cold Lead Database').item.json['Estimated Monthly Marketing Budget (£)']).toLocaleString('en-GB') }}\n\nProject Timeline:\n{{ $('Cold Lead Database').item.json['Project Timeline'] }}\n\nLead Score:\n{{ $('Cold Lead Database').item.json.LeadScore }}\n\nLead Category:\n{{ $('Cold Lead Database').item.json.LeadCategory }}\n\nAssigned To:\n{{ $('Cold Lead Database').item.json['Assigned to'] }}\n\nLead Source:\n{{ $('Cold Lead Database').item.json['Lead Source'] }}\n\n────────────────────────────\n\nNEXT ACTION\n\n• Add the lead to the long-term nurture sequence.\n• No immediate consultation is required.\n• Continue sending educational and value-driven marketing emails.\n• Monitor future engagement and reassess if the lead becomes active.",
+          "projects": [
+            "1216582709486109"
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.asana",
+      "typeVersion": 1,
+      "position": [
+        1392,
+        272
+      ],
+      "id": "38df4744-78a9-489e-b46d-5dabc71df010",
+      "name": "Follow-Up Task Cold"
+    },
+    {
+      "parameters": {
+        "unit": "hours"
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1568,
+        272
+      ],
+      "id": "659f2f31-9208-4ab9-b36d-77490cce1ed5",
+      "name": "Follow-up Delay Cold"
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Cold Lead Database').item.json.Email }}",
+        "subject": "Helpful marketing resources for your business \n Elevate Digital",
+        "message": "=<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Elevate Digital Follow-Up</title>\n\n  <style>\n    body,\n    table,\n    td,\n    p,\n    h1,\n    h2 {\n      margin: 0;\n      padding: 0;\n    }\n\n    @media only screen and (max-width: 600px) {\n      .email-container {\n        width: 100% !important;\n      }\n\n      .content-section {\n        padding: 34px 28px !important;\n      }\n\n      .main-heading {\n        font-size: 35px !important;\n        line-height: 1.25 !important;\n      }\n\n      .body-text {\n        font-size: 18px !important;\n        line-height: 1.7 !important;\n      }\n\n      .logo-image {\n        max-width: 300px !important;\n      }\n    }\n\n    @media (prefers-color-scheme: dark) {\n      .main-heading,\n      .section-heading,\n      .strong-text {\n        color: #ffffff !important;\n      }\n\n      .body-text,\n      .detail-text,\n      .footer-text {\n        color: #dce7f0 !important;\n      }\n\n      .summary-card,\n      .next-card {\n        border-color: #3b4f5d !important;\n      }\n    }\n\n    @media (prefers-color-scheme: light) {\n      .main-heading,\n      .section-heading,\n      .strong-text {\n        color: #18202a !important;\n      }\n\n      .body-text,\n      .detail-text,\n      .footer-text {\n        color: #3d4854 !important;\n      }\n\n      .summary-card,\n      .next-card {\n        border-color: #9ab8ca !important;\n      }\n    }\n  </style>\n</head>\n\n<body style=\"margin:0; padding:0; font-family:Arial, Helvetica, sans-serif;\">\n\n  <table\n    role=\"presentation\"\n    width=\"100%\"\n    cellspacing=\"0\"\n    cellpadding=\"0\"\n    border=\"0\"\n    style=\"width:100%;\"\n  >\n    <tr>\n      <td align=\"center\" style=\"padding:20px 10px;\">\n\n        <table\n          class=\"email-container\"\n          role=\"presentation\"\n          width=\"680\"\n          cellspacing=\"0\"\n          cellpadding=\"0\"\n          border=\"0\"\n          style=\"\n            width:100%;\n            max-width:680px;\n            border-radius:16px;\n            overflow:hidden;\n          \"\n        >\n\n          <tr>\n            <td\n              height=\"6\"\n              style=\"\n                height:6px;\n                background-color:#18a8c5;\n                font-size:0;\n                line-height:0;\n              \"\n            >\n              &nbsp;\n            </td>\n          </tr>\n\n          <tr>\n            <td\n              align=\"center\"\n              style=\"\n                padding:34px 24px 28px;\n                text-align:center;\n              \"\n            >\n              <img\n                class=\"logo-image\"\n                src=\"https://example.com/logo.png\"\n                alt=\"Elevate Digital\"\n                width=\"310\"\n                style=\"\n                  display:block;\n                  width:100%;\n                  max-width:310px;\n                  height:auto;\n                  margin:0 auto;\n                  border:0;\n                \"\n              >\n            </td>\n          </tr>\n\n          <tr>\n            <td\n              class=\"content-section\"\n              style=\"\n                padding:38px 44px 42px;\n              \"\n            >\n\n              <h1\n                class=\"main-heading\"\n                style=\"\n                  margin:0 0 30px;\n                  font-size:42px;\n                  line-height:1.22;\n                  font-weight:700;\n                  text-align:left;\n                \"\n              >\n                We’re here whenever you’re ready\n              </h1>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 24px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                Dear\n                <strong class=\"strong-text\">\n                  {{ $('Cold Lead Database').item.json.FullName }}\n                </strong>,\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 24px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                We wanted to follow up regarding your recent enquiry with\n                <strong class=\"strong-text\">Elevate Digital</strong>.\n                Thank you again for taking the time to share information about your business and marketing requirements with us.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 34px;\n                  font-size:19px;\n                  line-height:1.75;\n                \"\n              >\n                We understand that every business works with different priorities, budgets and timelines. Even if now is not the right time to begin a new marketing project, we would still be pleased to remain a helpful resource whenever your circumstances or priorities change.\n              </p>\n\n              <table\n                class=\"summary-card\"\n                role=\"presentation\"\n                width=\"100%\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  width:100%;\n                  border:1px solid;\n                  border-radius:14px;\n                \"\n              >\n                <tr>\n                  <td style=\"padding:28px;\">\n\n                    <h2\n                      class=\"section-heading\"\n                      style=\"\n                        margin:0 0 22px;\n                        font-size:27px;\n                        line-height:1.3;\n                        font-weight:700;\n                      \"\n                    >\n                      Your enquiry details\n                    </h2>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Company:</strong>\n                      {{ $('Cold Lead Database').item.json['Company Name'] }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Industry:</strong>\n                      {{ $('Cold Lead Database').item.json.Industry }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Company size:</strong>\n                      {{ $('Cold Lead Database').item.json['Company Size'] }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Marketing service required:</strong>\n                      {{ $('Cold Lead Database').item.json['Marketing Service Required'] }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 14px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Estimated monthly budget:</strong>\n                      £{{ Number($('Cold Lead Database').item.json['Estimated Monthly Marketing Budget (£)'] || 0).toLocaleString('en-GB') }}\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      <strong class=\"strong-text\">Project timeline:</strong>\n                      {{ $('Cold Lead Database').item.json['Project Timeline'] }}\n                    </p>\n\n                  </td>\n                </tr>\n              </table>\n\n              <table\n                class=\"next-card\"\n                role=\"presentation\"\n                width=\"100%\"\n                cellspacing=\"0\"\n                cellpadding=\"0\"\n                border=\"0\"\n                style=\"\n                  width:100%;\n                  margin-top:26px;\n                  border-left:5px solid #18a8c5;\n                  border-top:1px solid;\n                  border-right:1px solid;\n                  border-bottom:1px solid;\n                  border-radius:12px;\n                \"\n              >\n                <tr>\n                  <td style=\"padding:27px;\">\n\n                    <h2\n                      class=\"section-heading\"\n                      style=\"\n                        margin:0 0 18px;\n                        font-size:25px;\n                        line-height:1.3;\n                        font-weight:700;\n                      \"\n                    >\n                      How we can support you\n                    </h2>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 13px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • Tailored marketing strategies based on your business goals.\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 13px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • Marketing automation designed to save time and improve efficiency.\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0 0 13px;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • Lead generation and customer acquisition support.\n                    </p>\n\n                    <p\n                      class=\"detail-text\"\n                      style=\"\n                        margin:0;\n                        font-size:17px;\n                        line-height:1.65;\n                      \"\n                    >\n                      • Practical guidance whenever you are ready to move forward.\n                    </p>\n\n                  </td>\n                </tr>\n              </table>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:32px 0 22px;\n                  font-size:18px;\n                  line-height:1.75;\n                \"\n              >\n                If your priorities change or you would like to discuss your marketing goals in the future, simply reply to this email. Our team would be happy to speak with you.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0 0 22px;\n                  font-size:18px;\n                  line-height:1.75;\n                \"\n              >\n                Thank you again for considering Elevate Digital. We wish you continued success with your business and hope to have the opportunity to work with you in the future.\n              </p>\n\n              <p\n                class=\"body-text\"\n                style=\"\n                  margin:0;\n                  font-size:18px;\n                  line-height:1.7;\n                \"\n              >\n                Kind regards,<br>\n                <strong class=\"strong-text\">The Elevate Digital Team</strong>\n              </p>\n\n            </td>\n          </tr>\n\n          <tr>\n            <td\n              align=\"center\"\n              style=\"\n                padding:25px 20px;\n                border-top:1px solid #18a8c5;\n              \"\n            >\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0 0 6px;\n                  font-size:16px;\n                  font-weight:700;\n                \"\n              >\n                Elevate Digital\n              </p>\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0 0 10px;\n                  font-size:14px;\n                  line-height:1.6;\n                \"\n              >\n                Elevating Brands. Driving Growth.\n              </p>\n\n              <p\n                class=\"footer-text\"\n                style=\"\n                  margin:0;\n                  font-size:12px;\n                  line-height:1.6;\n                \"\n              >\n                © 2026 Elevate Digital. All rights reserved.\n              </p>\n\n            </td>\n          </tr>\n\n        </table>\n\n      </td>\n    </tr>\n  </table>\n\n</body>\n</html>",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "Elevate Digital"
+        }
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1744,
+        272
+      ],
+      "id": "2e1d0957-90b4-4298-8927-411b4e602e57",
+      "name": "Follow-Up Email Cold"
+    },
+    {
+      "parameters": {
+        "authentication": "airtableOAuth2Api",
+        "operation": "create",
+        "base": {
+          "__rl": true,
+          "value": "REPLACE_WITH_BASE",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital CRM"
+        },
+        "table": {
+          "__rl": true,
+          "value": "REPLACE_WITH_TABLE",
+          "mode": "id",
+          "cachedResultName": "Leads"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Lead Name": "={{ $('Cold Lead Database').item.json.FullName }}",
+            "Status": "Todo",
+            "Company": "={{ $('Cold Lead Database').item.json['Company Name'] }}",
+            "Business Email": "={{ $('Cold Lead Database').item.json.Email }}",
+            "Phone Number": "={{ $('Cold Lead Database').item.json['Phone Number'] }}",
+            "Industry": "={{ $('Cold Lead Database').item.json.Industry }}",
+            "Company Size": "={{ $('Cold Lead Database').item.json['Company Size'] }}",
+            "Marketing Service Required": "={{ $('Cold Lead Database').item.json['Marketing Service Required'] }}",
+            "Estimated Monthly Marketing Budget (£)": "={{ $('Cold Lead Database').item.json['Estimated Monthly Marketing Budget (£)'] }}",
+            "Project Timline": "={{ $('Cold Lead Database').item.json['Project Timeline'] }}",
+            "Lead Score": "={{ $('Cold Lead Database').item.json.LeadScore }}",
+            "Lead Temprature": "={{ $('Cold Lead Database').item.json.LeadCategory }}",
+            "CRM Status": "New Enquiry",
+            "Last Follow-Up Date": "2026-07-20T00:00:00",
+            "Date Recieved": "={{ DateTime.fromFormat(\n  $('Cold Lead Database').item.json['Submission Date'],\n  'dd/MM/yyyy HH:mm:ss'\n).toISO() }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Lead Name",
+              "displayName": "Lead Name",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Assignee",
+              "displayName": "Assignee",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
+                {
+                  "name": "Todo",
+                  "value": "Todo"
+                },
+                {
+                  "name": "In progress",
+                  "value": "In progress"
+                },
+                {
+                  "name": "Done",
+                  "value": "Done"
+                }
+              ],
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Attachments",
+              "displayName": "Attachments",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "array",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Attachment Summary",
+              "displayName": "Attachment Summary",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Business Email",
+              "displayName": "Business Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Company Size",
+              "displayName": "Company Size",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Marketing Service Required",
+              "displayName": "Marketing Service Required",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Estimated Monthly Marketing Budget (£)",
+              "displayName": "Estimated Monthly Marketing Budget (£)",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Project Timline",
+              "displayName": "Project Timline",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Lead Score",
+              "displayName": "Lead Score",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Lead Temprature",
+              "displayName": "Lead Temprature",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "CRM Status",
+              "displayName": "CRM Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
+                {
+                  "name": "New Enquiry",
+                  "value": "New Enquiry"
+                },
+                {
+                  "name": "Follow-Up Sent",
+                  "value": "Follow-Up Sent"
+                },
+                {
+                  "name": "Consultation Booked",
+                  "value": "Consultation Booked"
+                },
+                {
+                  "name": "Proposal Sent",
+                  "value": "Proposal Sent"
+                },
+                {
+                  "name": "Won",
+                  "value": "Won"
+                },
+                {
+                  "name": "Lost",
+                  "value": "Lost"
+                }
+              ],
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Assigned To",
+              "displayName": "Assigned To",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Date Recieved",
+              "displayName": "Date Recieved",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Last Follow-Up Date",
+              "displayName": "Last Follow-Up Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        1936,
+        272
+      ],
+      "id": "72eabea9-832d-43c4-908f-32888769a55a",
+      "name": "CRM Record Cold"
+    },
+    {
+      "parameters": {
+        "authentication": "airtableOAuth2Api",
+        "operation": "create",
+        "base": {
+          "__rl": true,
+          "value": "REPLACE_WITH_BASE",
+          "mode": "id",
+          "cachedResultName": "Elevate Digital CRM"
+        },
+        "table": {
+          "__rl": true,
+          "value": "REPLACE_WITH_TABLE",
+          "mode": "id",
+          "cachedResultName": "Leads"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Lead Name": "={{ $('Hot Lead Database').item.json.FullName }}",
+            "Status": "Todo",
+            "Company": "={{ $('Hot Lead Database').item.json['Company Name'] }}",
+            "Business Email": "={{ $('Hot Lead Database').item.json.Email }}",
+            "Phone Number": "={{ $('Hot Lead Database').item.json['Phone Number'] }}",
+            "Industry": "={{ $('Hot Lead Database').item.json.Industry }}",
+            "Company Size": "={{ $('Hot Lead Database').item.json['Company Size'] }}",
+            "Marketing Service Required": "={{ $('Hot Lead Database').item.json['Marketing Service Required'] }}",
+            "Estimated Monthly Marketing Budget (£)": "={{ $('Hot Lead Database').item.json['Estimated Monthly Marketing Budget (£)'] }}",
+            "Project Timline": "={{ $('Hot Lead Database').item.json['Project Timeline'] }}",
+            "Lead Score": "={{ $('Hot Lead Database').item.json.LeadScore }}",
+            "Lead Temprature": "={{ $('Hot Lead Database').item.json.LeadCategory }}",
+            "CRM Status": "Follow-Up Sent",
+            "Date Recieved": "={{ DateTime.fromFormat(\n  $('Hot Lead Database').item.json['Submission Date'],\n  'dd/MM/yyyy HH:mm:ss'\n).toISO() }}",
+            "Last Follow-Up Date": "2026-07-15T00:00:00"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Lead Name",
+              "displayName": "Lead Name",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Notes",
+              "displayName": "Notes",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Assignee",
+              "displayName": "Assignee",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
+                {
+                  "name": "Todo",
+                  "value": "Todo"
+                },
+                {
+                  "name": "In progress",
+                  "value": "In progress"
+                },
+                {
+                  "name": "Done",
+                  "value": "Done"
+                }
+              ],
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Attachments",
+              "displayName": "Attachments",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "array",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Attachment Summary",
+              "displayName": "Attachment Summary",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Company",
+              "displayName": "Company",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Business Email",
+              "displayName": "Business Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Phone Number",
+              "displayName": "Phone Number",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Industry",
+              "displayName": "Industry",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Company Size",
+              "displayName": "Company Size",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Marketing Service Required",
+              "displayName": "Marketing Service Required",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Estimated Monthly Marketing Budget (£)",
+              "displayName": "Estimated Monthly Marketing Budget (£)",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Project Timline",
+              "displayName": "Project Timline",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Lead Score",
+              "displayName": "Lead Score",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "number",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Lead Temprature",
+              "displayName": "Lead Temprature",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "CRM Status",
+              "displayName": "CRM Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "options",
+              "options": [
+                {
+                  "name": "New Enquiry",
+                  "value": "New Enquiry"
+                },
+                {
+                  "name": "Follow-Up Sent",
+                  "value": "Follow-Up Sent"
+                },
+                {
+                  "name": "Consultation Booked",
+                  "value": "Consultation Booked"
+                },
+                {
+                  "name": "Proposal Sent",
+                  "value": "Proposal Sent"
+                },
+                {
+                  "name": "Won",
+                  "value": "Won"
+                },
+                {
+                  "name": "Lost",
+                  "value": "Lost"
+                }
+              ],
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Assigned To",
+              "displayName": "Assigned To",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Date Recieved",
+              "displayName": "Date Recieved",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Last Follow-Up Date",
+              "displayName": "Last Follow-Up Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        1920,
+        -272
+      ],
+      "id": "bb486ddf-bd8b-47f2-9c89-3f689dcb846a",
+      "name": "CRM Record Hot"
+    }
+  ],
+  "connections": {
+    "Hot Lead Database": {
+      "main": [
+        [
+          {
+            "node": "Confirmation Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Warm Lead Database": {
+      "main": [
+        [
+          {
+            "node": "Confirmation Email Warm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cold Lead Database": {
+      "main": [
+        [
+          {
+            "node": "Confirmation Email Cold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "New Marketing Enquiry": {
+      "main": [
+        [
+          {
+            "node": "Clean and Format Lead Data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean and Format Lead Data": {
+      "main": [
+        [
+          {
+            "node": "Calculate Lead Score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculate Lead Score": {
+      "main": [
+        [
+          {
+            "node": "Route by Lead Category",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Route by Lead Category": {
+      "main": [
+        [
+          {
+            "node": "Hot Lead Database",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Warm Lead Database",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Cold Lead Database",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Confirmation Email": {
+      "main": [
+        [
+          {
+            "node": "Teams Alert",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Teams Alert": {
+      "main": [
+        [
+          {
+            "node": "Follow-up Task",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-up Task": {
+      "main": [
+        [
+          {
+            "node": "Follow-up Delay",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-up Delay": {
+      "main": [
+        [
+          {
+            "node": "Follow-Up Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-Up Email": {
+      "main": [
+        [
+          {
+            "node": "CRM Record Hot",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-up Task Warm": {
+      "main": [
+        [
+          {
+            "node": "Follow-Up Delay Warm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-Up Delay Warm": {
+      "main": [
+        [
+          {
+            "node": "Follow-Up Email Warm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Teams Alert Warm": {
+      "main": [
+        [
+          {
+            "node": "Follow-up Task Warm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Confirmation Email Warm": {
+      "main": [
+        [
+          {
+            "node": "Teams Alert Warm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-Up Email Warm": {
+      "main": [
+        [
+          {
+            "node": "CRM Record Warm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Confirmation Email Cold": {
+      "main": [
+        [
+          {
+            "node": "Team Alert Cold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Team Alert Cold": {
+      "main": [
+        [
+          {
+            "node": "Follow-Up Task Cold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-Up Task Cold": {
+      "main": [
+        [
+          {
+            "node": "Follow-up Delay Cold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-up Delay Cold": {
+      "main": [
+        [
+          {
+            "node": "Follow-Up Email Cold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Follow-Up Email Cold": {
+      "main": [
+        [
+          {
+            "node": "CRM Record Cold",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "id": "45f29a7df29951fc",
+  "active": false
+}
